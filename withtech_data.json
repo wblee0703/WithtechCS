@@ -1,0 +1,648 @@
+{
+    "details_SKH 이천_SOMA-2000::SOMA-H19-0903": {
+        "logs": [],
+        "maint": [
+            {
+                "content": "Standard Solution",
+                "date": "2026-02-07",
+                "id": 1769490121876,
+                "period": "30",
+                "type": "PM"
+            },
+            {
+                "content": "Sampling & Skimmer Cone",
+                "date": "2026-02-03",
+                "id": 1769492205005,
+                "period": "180",
+                "type": "PM"
+            },
+            {
+                "content": "Ion Lens",
+                "date": "2026-01-29",
+                "id": 1769494708384,
+                "period": "365",
+                "scheduledDate": "",
+                "type": "PM"
+            }
+        ],
+        "memo": "",
+        "setup": {
+            "building": "M14",
+            "contact": "010-9885-0393",
+            "custContact": "010-4690-5424",
+            "custEmail": "jun54.kim@sk.com",
+            "custEquipName": "4OGIM02",
+            "custManager": "김준",
+            "detailLoc": "X2 Y15",
+            "email": "wblee@withtech.co.kr",
+            "floor": "2층 Plenum",
+            "manager": "이원배",
+            "model": "SOMA-H19-0903"
+        }
+    },
+    "details_SKH 이천_ASFDSAFASDFASDF::ASDFSADFASDFASDF": {
+        "logs": [],
+        "maint": [],
+        "memo": "",
+        "setup": {
+            "model": "ASDFSADFASDFASDF"
+        }
+    },
+    "details_SKH 이천_SOMA-2000::111": {
+        "logs": [],
+        "maint": [],
+        "memo": "",
+        "setup": {
+            "model": "111"
+        }
+    },
+    "details_SKH 이천_ASDF::ASDF": {
+        "logs": [],
+        "maint": [],
+        "memo": "",
+        "setup": {
+            "model": "ASDF"
+        }
+    },
+    "details_SKH 이천_ASDFSDAF::ASDFSDAF": {
+        "logs": [],
+        "maint": [],
+        "memo": "",
+        "setup": {
+            "model": "ASDFSDAF"
+        }
+    },
+    "details_ENF 천안_SOMA-3000E::SOMA-EK24-0401": {
+        "logs": [
+            {
+                "date": "2026-02-04",
+                "id": 1769653698027,
+                "maintItem": "Standard Solution",
+                "memo": "1. Standard 교체 \n2. Sampler Cone 교체",
+                "type": "PM",
+                "worker": "이원배"
+            },
+            {
+                "date": "2026-02-05",
+                "id": 1769654300953,
+                "maintItem": "Standard Solution",
+                "memo": "std 교체",
+                "type": "PM",
+                "worker": "이원배 진봉균"
+            }
+        ],
+        "maint": [
+            {
+                "content": "Standard Solution",
+                "date": "2026-02-05",
+                "id": 1769587319809,
+                "period": "20",
+                "scheduledDate": "2026-02-11",
+                "type": "PM"
+            },
+            {
+                "content": "ors",
+                "date": "2026-01-29",
+                "id": 1769662030424,
+                "period": null,
+                "scheduledDate": "2026-02-11",
+                "type": "BM"
+            }
+        ],
+        "memo": "",
+        "setup": {
+            "building": "P2 공장",
+            "contact": "010-9885-0393",
+            "custContact": "010-5446-5559",
+            "custEmail": "yjg@enftech.com",
+            "custEquipName": "불산장비",
+            "custManager": "유민준",
+            "detailLoc": "클린룸",
+            "email": "wblee@withtech.co.kr",
+            "floor": "2층",
+            "manager": "이원배",
+            "model": "SOMA-EK24-0401"
+        }
+    },
+    "details_SKH_ㄴㅇ": {
+        "logs": [],
+        "maint": [
+            {
+                "content": "ㅁㄴㅇㅁㄴㅇ",
+                "date": "2026-01-21",
+                "id": 1768963343207,
+                "period": "",
+                "type": "PM"
+            },
+            {
+                "content": "ㄴㅅㅇㅁ",
+                "date": "2026-01-21",
+                "id": 1768963348984,
+                "period": "123",
+                "type": "PM"
+            },
+            {
+                "content": "ㄴㅇㄹ",
+                "date": "2026-01-21",
+                "id": 1768968248153,
+                "period": "",
+                "type": "PM"
+            }
+        ],
+        "memo": ""
+    },
+    "withtech_data": {
+        "ENF 아산": [
+            "SOMA::SOMA"
+        ],
+        "ENF 천안": [
+            "SOMA-3000E::SOMA-EK24-0401"
+        ],
+        "SEC 평택": [
+            "SOMA-2000::SOMA-2000"
+        ],
+        "SKH 이천": [
+            "SOMA-2000::SOMA-H19-0402",
+            "SOMA-2000::SOMA-H19-0903",
+            "SOMA-2000::SOMA-HK21-0202",
+            "WIM-100::WIM1-HK24-0401",
+            "ASDF::ASDF",
+            "ASDFSDFSADF::ASDFASDFASDF",
+            "ASFDSAFASDFASDF::ASDFSADFASDFASDF",
+            "ASDFASDFASDFSADF::ASFDASDFSADFASF"
+        ]
+    },
+    "details_SKH 이천_SOMA-2000::234K": {
+        "logs": [],
+        "maint": [],
+        "memo": "",
+        "setup": {
+            "contact": "",
+            "custContact": "",
+            "custManager": "",
+            "detailLoc": "",
+            "location": "",
+            "maker": "",
+            "manager": "",
+            "model": "234K",
+            "sn": ""
+        }
+    },
+    "details_SKH 이천_SOMA-2000::SOMA-H19-0402": {
+        "logs": [
+            {
+                "date": "2026-02-11",
+                "id": 1769659113767.132,
+                "maintItem": "Standard Solution 3",
+                "memo": "",
+                "type": "PM",
+                "worker": "이원배"
+            },
+            {
+                "date": "2026-02-11",
+                "id": 1769659113767.45,
+                "maintItem": "스키머콘",
+                "memo": "ㄴㅇㄹㄴㅇ",
+                "type": "PM",
+                "worker": "이원배"
+            },
+            {
+                "date": "2026-02-04",
+                "id": 1769661292178.633,
+                "maintItem": "스키머콘",
+                "memo": "sdjfkljsfdkljsakl\nsjfksldjafkl\nfsdjkljafsfkld",
+                "type": "PM",
+                "worker": "이원배 진봉균"
+            }
+        ],
+        "maint": [
+            {
+                "content": "Standard Solution",
+                "date": "2026-02-04",
+                "id": 1769490112046,
+                "period": 25,
+                "scheduledDate": "2026-02-08",
+                "type": "PM"
+            },
+            {
+                "content": "Sampling & Skimmer Cone",
+                "date": "2026-02-04",
+                "id": 1769492197520,
+                "period": "180",
+                "scheduledDate": "2026-02-08",
+                "type": "PM"
+            },
+            {
+                "content": "Ion Lens",
+                "date": "2026-01-30",
+                "id": 1769494883305,
+                "period": "365",
+                "scheduledDate": "2026-02-02",
+                "type": "PM"
+            }
+        ],
+        "memo": "",
+        "setup": {
+            "building": "M14",
+            "contact": "010-9885-0393",
+            "custContact": "010-4690-5424",
+            "custEmail": "jun54.kim@sk.com",
+            "custEquipName": "4OGIM01",
+            "custManager": "김준",
+            "detailLoc": "X25 Y8",
+            "email": "wblee@withtech.co.kr",
+            "floor": "2층 Plenum",
+            "manager": "이원배",
+            "model": "SOMA-H19-0402"
+        }
+    },
+    "user_accounts": [
+        {
+            "id": "admin",
+            "pw": "1004",
+            "role": "admin"
+        },
+        {
+            "id": "user",
+            "pw": "1234",
+            "role": "user"
+        },
+        {
+            "id": "owner",
+            "pw": "1234",
+            "role": "user"
+        }
+    ],
+    "details_SKH 이천_WIM-100::WIM1-HK24-0401": {
+        "logs": [],
+        "maint": [
+            {
+                "content": "Standard Solution",
+                "date": "2026-01-29",
+                "id": 1769488811527,
+                "period": 30,
+                "scheduledDate": "2026-02-11",
+                "type": "PM"
+            },
+            {
+                "content": "Sampling & Skimmer Cone",
+                "date": "2025-11-05",
+                "id": 1769492265251,
+                "period": "180",
+                "type": "PM"
+            },
+            {
+                "content": "Ion Lens",
+                "date": "2025-05-06",
+                "id": 1769494687832,
+                "period": "365",
+                "type": "PM"
+            }
+        ],
+        "memo": "",
+        "setup": {
+            "building": "M16",
+            "contact": "010-9885-0393",
+            "custContact": "010-4690-5424",
+            "custEmail": "jun54.kim@sk.com",
+            "custEquipName": "6FCME403",
+            "custManager": "김준",
+            "detailLoc": "X14 Y8",
+            "email": "wblee@withtech.co.kr",
+            "floor": "9층 Plenum",
+            "manager": "이원배",
+            "model": "WIM1-HK24-0401"
+        }
+    },
+    "details_SKH 이천_ASDFASDF::ASDFASDF": {
+        "logs": [],
+        "maint": [],
+        "memo": "",
+        "setup": {
+            "model": "ASDFASDF"
+        }
+    },
+    "details_SKH 이천_SOMA-2000::SOMA-HK21-0202": {
+        "logs": [],
+        "maint": [
+            {
+                "content": "Standard Solution",
+                "date": "2026-02-06",
+                "id": 1769490103387,
+                "period": "30",
+                "scheduledDate": "",
+                "type": "PM"
+            },
+            {
+                "content": "Sampling & Skimmer Cone",
+                "date": "2025-11-05",
+                "id": 1769492216944,
+                "period": 180,
+                "type": "PM"
+            },
+            {
+                "content": "Ion Lens",
+                "date": "2025-05-06",
+                "id": 1769494693606,
+                "period": "365",
+                "type": "PM"
+            }
+        ],
+        "memo": "",
+        "setup": {
+            "building": "M16",
+            "contact": "010-9885-0393",
+            "custContact": "010-4690-5424",
+            "custEmail": "jun54.kim@sk.com",
+            "custEquipName": "6CGM5001",
+            "custManager": "김준",
+            "detailLoc": "X12 Y8",
+            "email": "wblee@withtech.co.kr",
+            "floor": "5층 Plenum",
+            "manager": "이원배",
+            "model": "SOMA-HK21-0202"
+        }
+    },
+    "details_SKH 이천_SOMA-SOMA-2000::SOMA-SHK-SDHFK123": {
+        "logs": [],
+        "maint": [],
+        "memo": "",
+        "setup": {
+            "model": "SOMA-SHK-SDHFK123"
+        }
+    },
+    "details_SKH 이천_ASDFASDFASDFSADF::ASFDASDFSADFASF": {
+        "logs": [],
+        "maint": [],
+        "memo": "",
+        "setup": {
+            "model": "ASFDASDFSADFASF"
+        }
+    },
+    "details_ENF 아산_SOMA::SOMA": {
+        "logs": [],
+        "maint": [],
+        "memo": "",
+        "setup": {
+            "model": "SOMA"
+        }
+    },
+    "details_SEC 평택_SOMA-2000::SOMA-2000": {
+        "logs": [],
+        "maint": [],
+        "memo": "",
+        "setup": {
+            "model": "SOMA-2000"
+        }
+    },
+    "system_logs": [
+        {
+            "action": "LOGIN",
+            "details": "로그인 성공 (HOME)",
+            "target": "admin",
+            "timestamp": "2026-01-28T02:39:02.678Z"
+        },
+        {
+            "action": "ADD_SITE",
+            "details": "",
+            "target": "SKhynix",
+            "timestamp": "2026-01-28T03:02:24.431Z"
+        },
+        {
+            "action": "BACKUP_IMPORT",
+            "details": "데이터 복원 완료",
+            "target": "System",
+            "timestamp": "2026-01-28T03:04:59.035Z"
+        },
+        {
+            "action": "LOGIN",
+            "details": "로그인 성공 (HOME)",
+            "target": "admin",
+            "timestamp": "2026-01-28T04:09:40.006Z"
+        },
+        {
+            "action": "LOGIN",
+            "details": "로그인 성공 (HOME)",
+            "target": "admin",
+            "timestamp": "2026-01-28T04:49:13.462Z"
+        },
+        {
+            "action": "LOGIN",
+            "details": "로그인 성공 (HOME)",
+            "target": "admin",
+            "timestamp": "2026-01-28T04:53:10.150Z"
+        },
+        {
+            "action": "LOGIN",
+            "details": "로그인 성공 (HOME)",
+            "target": "admin",
+            "timestamp": "2026-01-28T05:03:14.254Z"
+        },
+        {
+            "action": "LOGIN",
+            "details": "로그인 성공 (HOME)",
+            "target": "admin",
+            "timestamp": "2026-01-28T05:04:43.934Z"
+        },
+        {
+            "action": "LOGIN",
+            "details": "로그인 성공 (HOME)",
+            "target": "admin",
+            "timestamp": "2026-01-28T05:10:34.366Z"
+        },
+        {
+            "action": "LOGIN",
+            "details": "로그인 성공 (HOME)",
+            "target": "admin",
+            "timestamp": "2026-01-28T05:27:14.270Z"
+        },
+        {
+            "action": "ADD_MAINTENANCE",
+            "details": "Type: PM, Content: Standard Solution",
+            "target": "SOMA-2000::SOMA-H19-0402",
+            "timestamp": "2026-01-28T08:00:36.965Z"
+        },
+        {
+            "action": "DELETE_MAINTENANCE",
+            "details": "ID: 1769495286221",
+            "target": "SOMA-3000E::SOMA-EK24-0401",
+            "timestamp": "2026-01-28T08:01:27.206Z"
+        },
+        {
+            "action": "ADD_MAINTENANCE",
+            "details": "Type: PM, Content: Standard Solution",
+            "target": "SOMA-3000E::SOMA-EK24-0401",
+            "timestamp": "2026-01-28T08:01:59.809Z"
+        },
+        {
+            "action": "LOGIN",
+            "details": "로그인 성공 (HOME)",
+            "target": "admin",
+            "timestamp": "2026-01-28T23:28:25.349Z"
+        },
+        {
+            "action": "UPDATE_MAINTENANCE",
+            "details": "ID: 1769565162917, Content: Standard Solution",
+            "target": "SOMA-2000::SOMA-H19-0402",
+            "timestamp": "2026-01-29T00:11:50.499Z"
+        },
+        {
+            "action": "UPDATE_MAINTENANCE",
+            "details": "ID: 1769587236965, Content: Standard Solution 3",
+            "target": "SOMA-2000::SOMA-H19-0402",
+            "timestamp": "2026-01-29T00:27:22.165Z"
+        },
+        {
+            "action": "DELETE_MAINTENANCE",
+            "details": "ID: 1769565165123",
+            "target": "SOMA-2000::SOMA-H19-0402",
+            "timestamp": "2026-01-29T02:00:14.300Z"
+        },
+        {
+            "action": "UPDATE_MEMO",
+            "details": "LogID: 1769653060186",
+            "target": "SOMA-2000::SOMA-H19-0402",
+            "timestamp": "2026-01-29T02:36:59.175Z"
+        },
+        {
+            "action": "UPDATE_MEMO",
+            "details": "LogID: 1769653060186",
+            "target": "SOMA-2000::SOMA-H19-0402",
+            "timestamp": "2026-01-29T02:37:01.184Z"
+        },
+        {
+            "action": "ADD_MAINTENANCE",
+            "details": "Type: PM, Content: 스키머콘",
+            "target": "SOMA-2000::SOMA-H19-0402",
+            "timestamp": "2026-01-29T03:57:42.763Z"
+        },
+        {
+            "action": "UPDATE_MAINTENANCE",
+            "details": "ID: 1769587236965, Content: Standard Solution 3",
+            "target": "SOMA-2000::SOMA-H19-0402",
+            "timestamp": "2026-01-29T04:00:33.191Z"
+        },
+        {
+            "action": "UPDATE_MAINTENANCE",
+            "details": "ID: 1769659062763, Content: 스키머콘",
+            "target": "SOMA-2000::SOMA-H19-0402",
+            "timestamp": "2026-01-29T04:00:37.803Z"
+        },
+        {
+            "action": "UPDATE_MAINTENANCE",
+            "details": "ID: 1769587236965, Content: Standard Solution 3",
+            "target": "SOMA-2000::SOMA-H19-0402",
+            "timestamp": "2026-01-29T04:00:41.075Z"
+        },
+        {
+            "action": "ADD_MAINTENANCE",
+            "details": "Type: BM, Content: ors",
+            "target": "SOMA-3000E::SOMA-EK24-0401",
+            "timestamp": "2026-01-29T04:47:10.424Z"
+        },
+        {
+            "action": "DELETE_LOG",
+            "details": "ID: 1769653060186",
+            "target": "SOMA-2000::SOMA-H19-0402",
+            "timestamp": "2026-01-29T04:48:55.860Z"
+        },
+        {
+            "action": "DELETE_LOG",
+            "details": "ID: 1769653856533",
+            "target": "SOMA-3000E::SOMA-EK24-0401",
+            "timestamp": "2026-01-29T04:49:23.868Z"
+        },
+        {
+            "action": "DELETE_LOG",
+            "details": "ID: 1769653289635",
+            "target": "SOMA-3000E::SOMA-EK24-0401",
+            "timestamp": "2026-01-29T04:49:40.002Z"
+        },
+        {
+            "action": "ADD_EQUIP",
+            "details": "Site: SEC 평택",
+            "target": "SOMA-2000::SOMA-2000",
+            "timestamp": "2026-01-29T05:04:49.822Z"
+        },
+        {
+            "action": "ADD_EQUIP",
+            "details": "Site: ENF 아산",
+            "target": "SOMA::SOMA",
+            "timestamp": "2026-01-29T05:04:55.510Z"
+        },
+        {
+            "action": "LOGIN",
+            "details": "로그인 성공 (HOME)",
+            "target": "admin",
+            "timestamp": "2026-01-29T23:02:41.684Z"
+        },
+        {
+            "action": "DELETE_MAINTENANCE",
+            "details": "ID: 1769565162917",
+            "target": "SOMA-2000::SOMA-H19-0402",
+            "timestamp": "2026-01-29T23:37:29.088Z"
+        },
+        {
+            "action": "DELETE_MAINTENANCE",
+            "details": "ID: 1769587236965",
+            "target": "SOMA-2000::SOMA-H19-0402",
+            "timestamp": "2026-01-29T23:37:30.575Z"
+        },
+        {
+            "action": "DELETE_MAINTENANCE",
+            "details": "ID: 1769659062763",
+            "target": "SOMA-2000::SOMA-H19-0402",
+            "timestamp": "2026-01-29T23:37:31.376Z"
+        },
+        {
+            "action": "LOGIN",
+            "details": "로그인 성공 (HOME)",
+            "target": "admin",
+            "timestamp": "2026-01-30T00:08:37.732Z"
+        },
+        {
+            "action": "LOGIN",
+            "details": "로그인 성공 (HOME)",
+            "target": "admin",
+            "timestamp": "2026-01-30T00:11:09.852Z"
+        },
+        {
+            "action": "LOGIN",
+            "details": "로그인 성공 (HOME)",
+            "target": "admin",
+            "timestamp": "2026-01-30T01:49:39.674Z"
+        },
+        {
+            "action": "LOGIN",
+            "details": "로그인 성공 (HOME)",
+            "target": "admin",
+            "timestamp": "2026-01-30T01:58:05.305Z"
+        },
+        {
+            "action": "LOGIN",
+            "details": "로그인 성공 (HOME)",
+            "target": "admin",
+            "timestamp": "2026-01-30T01:59:09.353Z"
+        },
+        {
+            "action": "LOGIN",
+            "details": "로그인 성공 (HOME)",
+            "target": "admin",
+            "timestamp": "2026-01-30T02:00:43.113Z"
+        },
+        {
+            "timestamp": "2026-01-30T02:01:45.000Z",
+            "action": "UPDATE_MAINTENANCE",
+            "target": "SOMA-2000::SOMA-H19-0402",
+            "details": "ID: 1769490112046, Content: Standard Solution"
+        }
+    ],
+    "details_SKH 이천_ASDFSDFSADF::ASDFASDFASDF": {
+        "logs": [],
+        "maint": [],
+        "memo": "",
+        "setup": {
+            "model": "ASDFASDFASDF"
+        }
+    }
+}
